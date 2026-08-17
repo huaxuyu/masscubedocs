@@ -2599,7 +2599,18 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
       <description>
         
         
-        &lt;h2&gt;Patch notes for v1.2.17 and v1.2.18&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1217-and-v1218&#34;&gt;&lt;/span&gt;
+        &lt;h2&gt;Patch notes for v1.2.19&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1219&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#patch-notes-for-v1219&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Improved the alignment accuracy by optimizing the alignment strategy. RT and m/z errors were considered together for better alignment results.&lt;/li&gt;
+&lt;li&gt;The finally reported m/z value for aligned feature is now the median m/z value across all samples instead of the m/z value in the reference sample.&lt;/li&gt;
+&lt;li&gt;Upper limits for mz_tol_ms1 and mz_tol_ms2 were set to 5.0 Da (0.02 Da before) for low-resolution MS data.&lt;/li&gt;
+&lt;li&gt;Code updates for database loading.&lt;/li&gt;
+&lt;li&gt;Default centroid_mz_tol (i.e. MS1 ions with m/z difference lower than this value will be combined before processing, designed for bad data deconvolution from Orbitrap MS) is changed from 5 mDa to 2 mDa.&lt;/li&gt;
+&lt;li&gt;Other minor changes of code notes.&lt;/li&gt;
+&lt;li&gt;New safe float function for better raw data loading.&lt;/li&gt;
+&lt;li&gt;Better indicators for error handling in the workflow.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Patch notes for v1.2.17 and v1.2.18&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1217-and-v1218&#34;&gt;&lt;/span&gt;
     &lt;a href=&#34;#patch-notes-for-v1217-and-v1218&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;Minor code and note edits.&lt;/li&gt;
 &lt;/ul&gt;

@@ -3,6 +3,17 @@ title: "Patch Notes"
 weight: 7
 ---
 
+## Patch notes for v1.2.19
+
+- Improved the alignment accuracy by optimizing the alignment strategy. RT and m/z errors were considered together for better alignment results.
+- The finally reported m/z value for aligned feature is now the median m/z value across all samples instead of the m/z value in the reference sample.
+- Upper limits for mz_tol_ms1 and mz_tol_ms2 were set to 5.0 Da (0.02 Da before) for low-resolution MS data.
+- Code updates for database loading.
+- Default centroid_mz_tol (i.e. MS1 ions with m/z difference lower than this value will be combined before processing, designed for bad data deconvolution from Orbitrap MS) is changed from 5 mDa to 2 mDa.
+- Other minor changes of code notes.
+- New safe float function for better raw data loading.
+- Better indicators for error handling in the workflow.
+
 ## Patch notes for v1.2.17 and v1.2.18
 
 - Minor code and note edits.
