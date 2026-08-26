@@ -34,7 +34,7 @@ MassCube is a Python computing library for mass spectrometry data processing in 
 
 - Starting from MassCube ver. 1.2.8, only one database is needed for the untargeted metabolomics workflow. Make sure you [download the latest version of MS/MS database](https://zenodo.org/records/17902514).
 
-# Patch notes for v1.2.20 and v1.2.21
+## Patch notes for v1.2.20 and v1.2.21
 
 - Added structured file metadata and consistent extension-free filenames.
 - Replaced scan id with the clearer raw_file_id, with compatibility for older mzpkl files.
