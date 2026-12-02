@@ -13,7 +13,8 @@
 
   <title>MassCube Documentation – MassCube</title>
   <meta name="description" content="Hello! Welcome to the MassCube documentation!
-Date: 2026-08-17 Version: 1.2.21" />
+Date: 2026-12-02 Version: 1.2.23
+These guides and installation instructions are for MassCube 1.2.23." />
   
   
     <link rel="canonical" href="https://example.org/docs/" itemprop="url" />
@@ -213,9 +214,9 @@ Date: 2026-08-17 Version: 1.2.21" />
             </li>
           <li>
               <a
-                href="#patch-notes-for-v1220-and-v1221"
+                href="#patch-notes-for-v1223"
                 class="flex rounded px-2 py-1.5 text-sm transition-colors [word-break:break-word] cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] contrast-more:border gap-2 before:opacity-25 before:content-['#'] text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-neutral-400 dark:hover:bg-primary-100/5 dark:hover:text-gray-50 contrast-more:text-gray-900 contrast-more:dark:text-gray-50 contrast-more:border-transparent contrast-more:hover:border-gray-900 contrast-more:dark:hover:border-gray-50"
-              >Patch notes for v1.2.20 and v1.2.21</a>
+              >Patch notes for v1.2.23</a>
             </li>
           </ul>
   <div class="ltr:pr-0 overflow-hidden">
@@ -767,7 +768,7 @@ Date: 2026-08-17 Version: 1.2.21" />
         </a>
       </li>
       <li class="my-2 scroll-my-6 scroll-py-6">
-        <a class="font-semibold inline-block text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-300 contrast-more:text-gray-900 contrast-more:underline contrast-more:dark:text-gray-50 w-full break-words" href="#patch-notes-for-v1220-and-v1221">Patch notes for v1.2.20 and v1.2.21
+        <a class="font-semibold inline-block text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-300 contrast-more:text-gray-900 contrast-more:underline contrast-more:dark:text-gray-50 w-full break-words" href="#patch-notes-for-v1223">Patch notes for v1.2.23
         </a>
       </li></ul>
       <div class="mt-8 border-t bg-white pt-8 shadow-[0_-12px_16px_white] dark:bg-dark dark:shadow-[0_-12px_16px_#111] sticky bottom-0 flex flex-col items-start gap-2 pb-8 dark:border-neutral-800 contrast-more:border-t contrast-more:border-neutral-400 contrast-more:shadow-none contrast-more:dark:border-neutral-400">
@@ -790,7 +791,8 @@ Date: 2026-08-17 Version: 1.2.21" />
         <div class="content">
           <h1>MassCube Documentation</h1>
           <p>Hello! Welcome to the MassCube documentation!</p>
-<p><strong>Date</strong>: 2026-08-17 <strong>Version</strong>: 1.2.21</p>
+<p><strong>Date</strong>: 2026-12-02 <strong>Version</strong>: 1.2.23</p>
+<p>These guides and installation instructions are for <strong>MassCube 1.2.23</strong>.</p>
 <h2>What is MassCube?<span class="absolute -mt-20" id="what-is-masscube"></span>
     <a href="#what-is-masscube" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>MassCube is a Python computing library for mass spectrometry data processing in metabolomics.</p>
 <h2>Features<span class="absolute -mt-20" id="features"></span>
@@ -822,14 +824,13 @@ Date: 2026-08-17 Version: 1.2.21" />
     <a href="#must-reads" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><ul>
 <li>Starting from MassCube ver. 1.2.8, only one database is needed for the untargeted metabolomics workflow. Make sure you <a href="https://zenodo.org/records/17902514" target="_blank" rel="noopener">download the latest version of MS/MS database</a>.</li>
 </ul>
-<h2>Patch notes for v1.2.20 and v1.2.21<span class="absolute -mt-20" id="patch-notes-for-v1220-and-v1221"></span>
-    <a href="#patch-notes-for-v1220-and-v1221" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><ul>
-<li>Added structured file metadata and consistent extension-free filenames.</li>
-<li>Replaced scan id with the clearer raw_file_id, with compatibility for older mzpkl files.</li>
-<li>Improved MS/MS library loading and annotation error handling. Empty experimental MS/MS spectra can now be correctly handled. We thank <a href="https://github.com/DKruttika" target="_blank" rel="noopener">Kruttika</a> for reporting the issue.</li>
-<li>Refined feature finalization, peak boundaries, and visualization.</li>
+<h2>Patch notes for v1.2.23<span class="absolute -mt-20" id="patch-notes-for-v1223"></span>
+    <a href="#patch-notes-for-v1223" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><ul>
+<li>Added restricted readers for saved pickle data and MS/MS libraries.</li>
+<li>Fixed normalization, gap filling, feature merging, RT correction, and alignment reuse.</li>
+<li>Improved classifier prediction, spectral-library consistency, and statistical-analysis fixes.</li>
 </ul>
-<p>Previous patch notes can be found <a href="../docs/release_notes" >here</a>.</p>
+<p>Full patch notes and compatibility details can be found <a href="release_notes/" >here</a>.</p>
         </div>
         <div class="mt-16"></div>
         

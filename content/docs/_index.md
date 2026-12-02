@@ -5,7 +5,9 @@ title: MassCube Documentation
 
 Hello! Welcome to the MassCube documentation!
 
-**Date**: 2026-08-17 **Version**: 1.2.21
+**Date**: 2026-12-02 **Version**: 1.2.23
+
+These guides and installation instructions are for **MassCube 1.2.23**.
 
 <!--more-->
 
@@ -34,11 +36,10 @@ MassCube is a Python computing library for mass spectrometry data processing in 
 
 - Starting from MassCube ver. 1.2.8, only one database is needed for the untargeted metabolomics workflow. Make sure you [download the latest version of MS/MS database](https://zenodo.org/records/17902514).
 
-## Patch notes for v1.2.20 and v1.2.21
+## Patch notes for v1.2.23
 
-- Added structured file metadata and consistent extension-free filenames.
-- Replaced scan id with the clearer raw_file_id, with compatibility for older mzpkl files.
-- Improved MS/MS library loading and annotation error handling. Empty experimental MS/MS spectra can now be correctly handled. We thank [Kruttika](https://github.com/DKruttika) for reporting the issue.
-- Refined feature finalization, peak boundaries, and visualization.
+- Added restricted readers for saved pickle data and MS/MS libraries.
+- Fixed normalization, gap filling, feature merging, RT correction, and alignment reuse.
+- Improved classifier prediction, spectral-library consistency, and statistical-analysis fixes.
 
-Previous patch notes can be found [here](../docs/release_notes).
+Full patch notes and compatibility details can be found [here](release_notes/).

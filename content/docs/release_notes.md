@@ -3,6 +3,60 @@ title: "Patch Notes"
 weight: 7
 ---
 
+## Patch notes for v1.2.23
+
+This maintenance release fixes security and data-processing issues.
+
+### Security
+
+- Replaced unrestricted pickle loading with restricted readers that allow only
+  explicitly supported data classes and reconstruction helpers. This covers
+  MS/MS libraries (including embedded spectrum metadata), RT correction models,
+  aligned features, saved workflow objects, `.mzpkl` files, classifier/scaler
+  artifacts, and bundled resources.
+- Malicious or unsupported pickle objects are rejected before their code can
+  execute. Malformed library data now produces consistent loading errors,
+  including errors encountered while reading individual spectrum metadata.
+
+### Bug fixes
+
+- Fixed PQN normalization when no blank samples are present. Missing usable
+  reference features and invalid normalization factors now raise explicit
+  errors instead of silently producing invalid results.
+- Corrected the LOWESS fallback condition so that a correction that increases
+  QC relative standard deviation is discarded.
+- Corrected gap-filled peak areas to use the same time units as detected peaks.
+  Feature merging now preserves per-sample detection records and updates
+  detection rates, preventing detected peaks from being treated as missing.
+- Fixed RT correction when no suitable anchor features are available.
+- Alignment reuse now checks sample metadata, processed feature files,
+  processing parameters, and annotation inputs before accepting cached results.
+- JSON and MSP libraries now use the same entropy weighting as the standard
+  PKL database builder. Existing PKL libraries retain their stored weighting.
+- Fixed classifier prediction to use the correct workflow entry point, identify
+  QC/blank samples consistently, and select sample columns by name. Saved
+  scalers now match the features selected for the model. Missing required
+  features and incompatible legacy scalers produce explicit errors rather than
+  substituting an unrelated peak or failing with a dimension mismatch.
+- Fixed t-tests and ANOVA with Python-list group labels, sample-flag parsing in
+  workflow evaluation, and the output-path argument in the mirror-plot wrapper.
+
+### Compatibility
+
+- Pickles containing custom or unsupported classes are rejected. Supported
+  legacy workflow and scan aliases remain readable.
+- Projects without an alignment-input record rebuild alignment on their first
+  resumed run. Classifiers with incompatible legacy scalers must be rebuilt.
+- PQN remains the only implemented sample-normalization method. Unsupported method
+  names now raise an explicit error.
+
+## Patch notes for v1.2.20 and v1.2.21
+
+- Added structured file metadata and consistent extension-free filenames.
+- Replaced scan id with the clearer raw_file_id, with compatibility for older mzpkl files.
+- Improved MS/MS library loading and annotation error handling. Empty experimental MS/MS spectra can now be correctly handled. We thank [Kruttika](https://github.com/DKruttika) for reporting the issue.
+- Refined feature finalization, peak boundaries, and visualization.
+
 ## Patch notes for v1.2.19
 
 - Improved the alignment accuracy by optimizing the alignment strategy. RT and m/z errors were considered together for better alignment results.

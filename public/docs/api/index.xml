@@ -1579,7 +1579,7 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
       <description>
         
         
-        &lt;p&gt;Documentation is under construction. Please check our source code directly for the latest updates.&lt;/p&gt;
+        &lt;p&gt;The &lt;code&gt;network&lt;/code&gt; module is not included in MassCube 1.2.23.&lt;/p&gt;
 
       </description>
     </item>

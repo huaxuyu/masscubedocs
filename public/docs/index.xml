@@ -882,7 +882,7 @@ selected_features : one-dimensional numpy array
         
         
         &lt;h2&gt;Install Python&lt;span class=&#34;absolute -mt-20&#34; id=&#34;install-python&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#install-python&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Download &lt;a href=&#34;https://www.python.org/downloads/release/python-3117/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Python 3.11.7&lt;/a&gt; to start. Python &amp;gt;=3.8 is recommended.&lt;/p&gt;
+    &lt;a href=&#34;#install-python&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;MassCube &lt;strong&gt;1.2.23&lt;/strong&gt; supports Python &lt;strong&gt;3.9–3.12&lt;/strong&gt;. Python 3.11 is recommended; you can start with &lt;a href=&#34;https://www.python.org/downloads/release/python-3117/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Python 3.11.7&lt;/a&gt;.&lt;/p&gt;
 
 
 
@@ -912,8 +912,8 @@ selected_features : one-dimensional numpy array
 &lt;/div&gt;
 
 &lt;h2&gt;Install &lt;em&gt;masscube&lt;/em&gt;&lt;span class=&#34;absolute -mt-20&#34; id=&#34;install-_masscube_&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#install-_masscube_&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;em&gt;masscube&lt;/em&gt; is a Python package that can be installed using &lt;strong&gt;pip&lt;/strong&gt;. Open terminal and run&lt;/p&gt;
-&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;pip install masscube
+    &lt;a href=&#34;#install-_masscube_&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;em&gt;masscube&lt;/em&gt; is a Python package that can be installed using &lt;strong&gt;pip&lt;/strong&gt;. Install the version covered by this documentation:&lt;/p&gt;
+&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;python -m pip install &amp;#34;masscube==1.2.23&amp;#34;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&#34;opacity-0 transition group-hover/code:opacity-100 flex gap-1 absolute m-[11px] right-0 top-0&#34;&gt;
     &lt;button
       class=&#34;code-copy-btn group/copybtn transition-all active:opacity-50 bg-primary-700/5 border border-black/5 text-gray-600 hover:text-gray-900 rounded-md p-1.5 dark:bg-primary-300/10 dark:border-white/10 dark:text-gray-400 dark:hover:text-gray-50&#34;
@@ -924,8 +924,8 @@ selected_features : one-dimensional numpy array
     &lt;/button&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;p&gt;To update the package to the latest version, open terminal and run&lt;/p&gt;
-&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;pip install masscube --upgrade
+&lt;p&gt;To update an earlier installation to &lt;strong&gt;1.2.23&lt;/strong&gt;, open terminal and run&lt;/p&gt;
+&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;python -m pip install --upgrade &amp;#34;masscube==1.2.23&amp;#34;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&#34;opacity-0 transition group-hover/code:opacity-100 flex gap-1 absolute m-[11px] right-0 top-0&#34;&gt;
     &lt;button
       class=&#34;code-copy-btn group/copybtn transition-all active:opacity-50 bg-primary-700/5 border border-black/5 text-gray-600 hover:text-gray-900 rounded-md p-1.5 dark:bg-primary-300/10 dark:border-white/10 dark:text-gray-400 dark:hover:text-gray-50&#34;
@@ -937,7 +937,7 @@ selected_features : one-dimensional numpy array
   &lt;/div&gt;
 &lt;/div&gt;
 &lt;p&gt;To only install &lt;em&gt;masscube&lt;/em&gt; for the current user, add the &lt;code&gt;--user&lt;/code&gt; flag. This is to avoid permission issues when installing packages globally (e.g. you are not an administrator).&lt;/p&gt;
-&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;pip install --user masscube
+&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;python -m pip install --user &amp;#34;masscube==1.2.23&amp;#34;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&#34;opacity-0 transition group-hover/code:opacity-100 flex gap-1 absolute m-[11px] right-0 top-0&#34;&gt;
     &lt;button
       class=&#34;code-copy-btn group/copybtn transition-all active:opacity-50 bg-primary-700/5 border border-black/5 text-gray-600 hover:text-gray-900 rounded-md p-1.5 dark:bg-primary-300/10 dark:border-white/10 dark:text-gray-400 dark:hover:text-gray-50&#34;
@@ -949,23 +949,38 @@ selected_features : one-dimensional numpy array
   &lt;/div&gt;
 &lt;/div&gt;
 &lt;p&gt;Dependencies will be automatically installed. Consider creating a &lt;a href=&#34;https://docs.python.org/3/library/venv.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;virtual environment&lt;/a&gt; if you&amp;rsquo;re working with Python on multiple projects.&lt;/p&gt;
+&lt;p&gt;Confirm the installed version:&lt;/p&gt;
+&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-console&#34; data-lang=&#34;console&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;go&#34;&gt;python -c &amp;#34;from importlib.metadata import version; print(version(&amp;#39;masscube&amp;#39;))&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&#34;opacity-0 transition group-hover/code:opacity-100 flex gap-1 absolute m-[11px] right-0 top-0&#34;&gt;
+    &lt;button
+      class=&#34;code-copy-btn group/copybtn transition-all active:opacity-50 bg-primary-700/5 border border-black/5 text-gray-600 hover:text-gray-900 rounded-md p-1.5 dark:bg-primary-300/10 dark:border-white/10 dark:text-gray-400 dark:hover:text-gray-50&#34;
+      title=&#34;Copy code&#34;
+    &gt;
+      &lt;div class=&#34;group-[.copied]/copybtn:hidden copy-icon pointer-events-none h-4 w-4&#34;&gt;&lt;/div&gt;
+      &lt;div class=&#34;hidden group-[.copied]/copybtn:block success-icon pointer-events-none h-4 w-4&#34;&gt;&lt;/div&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;The output should be &lt;code&gt;1.2.23&lt;/code&gt;.&lt;/p&gt;
 &lt;details class=&#34;last-of-type:mb-0 rounded-lg bg-neutral-50 dark:bg-neutral-800 p-2 mt-4 group&#34; &gt;
   &lt;summary class=&#34;flex items-center cursor-pointer select-none list-none p-1 rounded transition-colors hover:bg-gray-100 dark:hover:bg-neutral-800 before:mr-1 before:inline-block before:transition-transform before:content-[&#39;&#39;] dark:before:invert rtl:before:rotate-180 group-open:before:rotate-90&#34;&gt;
     &lt;strong class=&#34;text-lg&#34;&gt;Dependencies&lt;/strong&gt;
   &lt;/summary&gt;
   &lt;div class=&#34;p-2 overflow-hidden&#34;&gt;
     &lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;pre&gt;&lt;code&gt;dependencies = [
-    &amp;#34;numpy&amp;gt;=1.24&amp;#34;,
+    &amp;#34;numpy&amp;gt;=1.24,&amp;lt;2&amp;#34;,
     &amp;#34;pandas&amp;gt;=2.2.1&amp;#34;,
     &amp;#34;pyteomics==4.6.3&amp;#34;,
     &amp;#34;scipy&amp;gt;=1.10.1&amp;#34;,
     &amp;#34;tqdm&amp;gt;=4.66.1&amp;#34;,
+    &amp;#34;joblib&amp;gt;=1.3&amp;#34;,
     &amp;#34;lxml&amp;gt;=4.9.3&amp;#34;,
     &amp;#34;matplotlib&amp;gt;=3.8.2&amp;#34;,
-    &amp;#34;ms_entropy==1.2.2&amp;#34;,
+    &amp;#34;ms_entropy==1.3.4&amp;#34;,
     &amp;#34;scikit-learn&amp;gt;=1.3.2&amp;#34;,
     &amp;#34;statsmodels&amp;gt;=0.14.2&amp;#34;,
     &amp;#34;umap-learn&amp;gt;=0.5.7&amp;#34;,
+    &amp;#34;IsoSpecPy&amp;gt;=2.2.3&amp;#34;,
 ]&lt;/code&gt;&lt;/pre&gt;&lt;div class=&#34;opacity-0 transition group-hover/code:opacity-100 flex gap-1 absolute m-[11px] right-0 top-0&#34;&gt;
     &lt;button
       class=&#34;code-copy-btn group/copybtn transition-all active:opacity-50 bg-primary-700/5 border border-black/5 text-gray-600 hover:text-gray-900 rounded-md p-1.5 dark:bg-primary-300/10 dark:border-white/10 dark:text-gray-400 dark:hover:text-gray-50&#34;
@@ -2000,7 +2015,7 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
       <description>
         
         
-        &lt;p&gt;Documentation is under construction. Please check our source code directly for the latest updates.&lt;/p&gt;
+        &lt;p&gt;The &lt;code&gt;network&lt;/code&gt; module is not included in MassCube 1.2.23.&lt;/p&gt;
 
       </description>
     </item>
@@ -2016,6 +2031,7 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
         
         &lt;p&gt;Let’s dive into the untargeted metabolomics workflow, designed to simplify and streamline untargeted metabolomics analysis. This powerful workflow delivers comprehensive results with just a single command.&lt;/p&gt;
 &lt;p&gt;If you haven’t installed MassCube yet, be sure to follow the &lt;a href=&#34;../installation&#34; &gt;installation guide&lt;/a&gt; before proceeding.&lt;/p&gt;
+&lt;p&gt;This guide is for &lt;strong&gt;MassCube 1.2.23&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2&gt;The MassCube untargeted metabolomics workflow&lt;span class=&#34;absolute -mt-20&#34; id=&#34;the-masscube-untargeted-metabolomics-workflow&#34;&gt;&lt;/span&gt;
     &lt;a href=&#34;#the-masscube-untargeted-metabolomics-workflow&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;One command to process untargeted metabolomics data (&lt;strong&gt;Fig. 1&lt;/strong&gt;).&lt;/p&gt;
 &lt;p&gt;
@@ -2212,7 +2228,7 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
 &lt;/ol&gt;
 &lt;h2&gt;More about parameters&lt;span class=&#34;absolute -mt-20&#34; id=&#34;more-about-parameters&#34;&gt;&lt;/span&gt;
     &lt;a href=&#34;#more-about-parameters&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Explanation of the commonly used parameters for the &lt;code&gt;untargeted-metabolomics&lt;/code&gt; workflow can be found &lt;a href=&#34;https://huaxuyu.github.io/masscube_parameters/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;For more tunable parameters, please refer to the &lt;a href=&#34;https://example.org/docs/api&#34; &gt;API documentation&lt;/a&gt; or the source code in the &lt;code&gt;params&lt;/code&gt; module.&lt;/p&gt;
+&lt;p&gt;For more tunable parameters, please refer to the &lt;a href=&#34;../../api/&#34; &gt;API documentation&lt;/a&gt; or the source code in the &lt;code&gt;params&lt;/code&gt; module.&lt;/p&gt;
 
       </description>
     </item>
@@ -2402,7 +2418,7 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
     &lt;a href=&#34;#introduction&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Data processing is critical for metabolomics studies. A series of steps are required to process the raw data to generate biological hypothesis that can be further validated.&lt;/p&gt;
 &lt;p&gt;The MassCube untargeted metabolomics workflow aims to address the burdens in mass spectrometry-based metabolomics data processing. It integrates metadata curation, feature detection, evaluation, alignment, annotation, and statistical analysis to provide users with a comprehensive view of the data.&lt;/p&gt;
 &lt;h2&gt;How to use&lt;span class=&#34;absolute -mt-20&#34; id=&#34;how-to-use&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#how-to-use&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Please refer to the &lt;a href=&#34;https://example.org/docs/quickstart&#34; &gt;quick start guide&lt;/a&gt;.&lt;/p&gt;
+    &lt;a href=&#34;#how-to-use&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Please refer to the &lt;a href=&#34;../../quickstart/&#34; &gt;quick start guide&lt;/a&gt;.&lt;/p&gt;
 &lt;h2&gt;Explainations of the workflow&lt;span class=&#34;absolute -mt-20&#34; id=&#34;explainations-of-the-workflow&#34;&gt;&lt;/span&gt;
     &lt;a href=&#34;#explainations-of-the-workflow&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div class=&#34;code-block relative mt-6 first:mt-0 group/code&#34;&gt;&lt;div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
@@ -2599,7 +2615,59 @@ for faster reloading. The &lt;code&gt;mzpkl&lt;/code&gt; file format is a pickle
       <description>
         
         
-        &lt;h2&gt;Patch notes for v1.2.19&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1219&#34;&gt;&lt;/span&gt;
+        &lt;h2&gt;Patch notes for v1.2.23&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1223&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#patch-notes-for-v1223&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;This maintenance release fixes security and data-processing issues.&lt;/p&gt;
+&lt;h3&gt;Security&lt;span class=&#34;absolute -mt-20&#34; id=&#34;security&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#security&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Replaced unrestricted pickle loading with restricted readers that allow only
+explicitly supported data classes and reconstruction helpers. This covers
+MS/MS libraries (including embedded spectrum metadata), RT correction models,
+aligned features, saved workflow objects, &lt;code&gt;.mzpkl&lt;/code&gt; files, classifier/scaler
+artifacts, and bundled resources.&lt;/li&gt;
+&lt;li&gt;Malicious or unsupported pickle objects are rejected before their code can
+execute. Malformed library data now produces consistent loading errors,
+including errors encountered while reading individual spectrum metadata.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bug fixes&lt;span class=&#34;absolute -mt-20&#34; id=&#34;bug-fixes&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#bug-fixes&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Fixed PQN normalization when no blank samples are present. Missing usable
+reference features and invalid normalization factors now raise explicit
+errors instead of silently producing invalid results.&lt;/li&gt;
+&lt;li&gt;Corrected the LOWESS fallback condition so that a correction that increases
+QC relative standard deviation is discarded.&lt;/li&gt;
+&lt;li&gt;Corrected gap-filled peak areas to use the same time units as detected peaks.
+Feature merging now preserves per-sample detection records and updates
+detection rates, preventing detected peaks from being treated as missing.&lt;/li&gt;
+&lt;li&gt;Fixed RT correction when no suitable anchor features are available.&lt;/li&gt;
+&lt;li&gt;Alignment reuse now checks sample metadata, processed feature files,
+processing parameters, and annotation inputs before accepting cached results.&lt;/li&gt;
+&lt;li&gt;JSON and MSP libraries now use the same entropy weighting as the standard
+PKL database builder. Existing PKL libraries retain their stored weighting.&lt;/li&gt;
+&lt;li&gt;Fixed classifier prediction to use the correct workflow entry point, identify
+QC/blank samples consistently, and select sample columns by name. Saved
+scalers now match the features selected for the model. Missing required
+features and incompatible legacy scalers produce explicit errors rather than
+substituting an unrelated peak or failing with a dimension mismatch.&lt;/li&gt;
+&lt;li&gt;Fixed t-tests and ANOVA with Python-list group labels, sample-flag parsing in
+workflow evaluation, and the output-path argument in the mirror-plot wrapper.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Compatibility&lt;span class=&#34;absolute -mt-20&#34; id=&#34;compatibility&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#compatibility&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Pickles containing custom or unsupported classes are rejected. Supported
+legacy workflow and scan aliases remain readable.&lt;/li&gt;
+&lt;li&gt;Projects without an alignment-input record rebuild alignment on their first
+resumed run. Classifiers with incompatible legacy scalers must be rebuilt.&lt;/li&gt;
+&lt;li&gt;PQN remains the only implemented sample-normalization method. Unsupported method
+names now raise an explicit error.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Patch notes for v1.2.20 and v1.2.21&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1220-and-v1221&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#patch-notes-for-v1220-and-v1221&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Added structured file metadata and consistent extension-free filenames.&lt;/li&gt;
+&lt;li&gt;Replaced scan id with the clearer raw_file_id, with compatibility for older mzpkl files.&lt;/li&gt;
+&lt;li&gt;Improved MS/MS library loading and annotation error handling. Empty experimental MS/MS spectra can now be correctly handled. We thank &lt;a href=&#34;https://github.com/DKruttika&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kruttika&lt;/a&gt; for reporting the issue.&lt;/li&gt;
+&lt;li&gt;Refined feature finalization, peak boundaries, and visualization.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Patch notes for v1.2.19&lt;span class=&#34;absolute -mt-20&#34; id=&#34;patch-notes-for-v1219&#34;&gt;&lt;/span&gt;
     &lt;a href=&#34;#patch-notes-for-v1219&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;Improved the alignment accuracy by optimizing the alignment strategy. RT and m/z errors were considered together for better alignment results.&lt;/li&gt;
 &lt;li&gt;The finally reported m/z value for aligned feature is now the median m/z value across all samples instead of the m/z value in the reference sample.&lt;/li&gt;

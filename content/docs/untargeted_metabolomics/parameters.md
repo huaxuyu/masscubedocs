@@ -37,4 +37,4 @@ Here we summarized six most important parameters in _masscube_ for untargeted me
 
 Explanation of the commonly used parameters for the `untargeted-metabolomics` workflow can be found [here](https://huaxuyu.github.io/masscube_parameters/).
 
-For more tunable parameters, please refer to the [API documentation](/docs/api) or the source code in the `params` module.
+For more tunable parameters, please refer to the [API documentation](../../api/) or the source code in the `params` module.

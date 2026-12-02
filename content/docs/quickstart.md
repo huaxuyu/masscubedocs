@@ -8,6 +8,8 @@ Let’s dive into the untargeted metabolomics workflow, designed to simplify and
 
 If you haven’t installed MassCube yet, be sure to follow the [installation guide](../installation) before proceeding.
 
+This guide is for **MassCube 1.2.23**.
+
 ## The MassCube untargeted metabolomics workflow
 
 One command to process untargeted metabolomics data (**Fig. 1**).

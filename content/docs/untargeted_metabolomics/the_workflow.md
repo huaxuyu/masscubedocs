@@ -12,7 +12,7 @@ The MassCube untargeted metabolomics workflow aims to address the burdens in mas
 
 ## How to use
 
-Please refer to the [quick start guide](/docs/quickstart).
+Please refer to the [quick start guide](../../quickstart/).
 
 ## Explainations of the workflow
 
